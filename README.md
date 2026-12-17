@@ -2,14 +2,14 @@
 
 适用于 Steam 版 **In Falsus 1.5.0 · Windows x64**。无需先通关剧情，即可在选曲页查看受剧情进度限制的歌曲，选择已有谱面的难度。v2 同时修正了游玩时的占位曲绘和难度问号，以及结算页的难度数字。
 
-[下载 v2 补丁](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) · [查看更新日志](CHANGELOG.md)
+[直接下载 GameAssembly.dll](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/download/v2/GameAssembly.dll) · [v2 发布说明](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) · [查看更新日志](CHANGELOG.md)
 
 ## 安装与升级
 
 1. 完全退出游戏。在 Steam 库中右键 **In Falsus**，选择 **管理 → 浏览本地文件**。打开后应能看到 `infalsus.exe` 和 `GameAssembly.dll`。
 2. 把原版 `GameAssembly.dll` 备份到游戏目录之外。从 v1 升级时，请保留之前的原版备份。
-3. 从 [v2 Release](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) 的 **Assets** 下载 `GameAssembly_ShowAll_v2.dll`。GitHub 自动生成的源码压缩包只包含文档。
-4. 将下载的文件复制到游戏根目录，把现有 DLL 改名留存，再将新文件重命名为 `GameAssembly.dll`。请先在资源管理器中开启文件扩展名显示，避免多出一个 `.dll`。
+3. 从 [v2 Release](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) 的 **Assets** 下载 `GameAssembly.dll`。可选的 `GameAssembly.dll.sha256` 用于校验文件。
+4. 将下载的 `GameAssembly.dll` 复制到 `infalsus.exe` 所在目录，选择**替换目标中的文件**。无需改名。
 5. 从 Steam 启动游戏，进入选曲页。可以选一首之前因剧情进度而锁定的歌曲，检查游玩和结算时的曲绘与难度数字。
 
 ## 补丁范围
@@ -26,13 +26,12 @@
 | 文件 | SHA-256 |
 | --- | --- |
 | 1.5.0 原版 `GameAssembly.dll` | `36db4bed0b69d17ca230683d76899a363a70e7675abf4b1c5a61e555d2d38dfc` |
-| v2 补丁 `GameAssembly_ShowAll_v2.dll` | `1432031f07e1bca2ce87ae69114d59a56ce6a22e3d07943bc044071b4ca947de` |
+| v2 补丁 `GameAssembly.dll` | `1432031f07e1bca2ce87ae69114d59a56ce6a22e3d07943bc044071b4ca947de` |
 
-在文件所在目录打开 PowerShell，按需运行以下命令。输出中的大小写不影响比对。
+原版和补丁文件同名。替换前，分别在游戏目录和下载目录中打开 PowerShell，运行以下命令，对照上表检查各自的哈希值。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\GameAssembly.dll
-Get-FileHash -Algorithm SHA256 -LiteralPath .\GameAssembly_ShowAll_v2.dll
 ```
 
 ## 卸载与排查
