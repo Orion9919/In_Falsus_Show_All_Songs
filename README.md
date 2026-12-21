@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # In Falsus 全曲显示补丁
 
 适用于 Steam 版 **In Falsus 1.5.0 · Windows x64**。无需先通关剧情，即可在选曲页查看受剧情进度限制的歌曲，选择已有谱面的难度。v2 同时修正了游玩时的占位曲绘和难度问号，以及结算页的难度数字。
