@@ -1,5 +1,15 @@
 # 更新日志
 
+## [v3](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v3) · 2026-12-23
+
+适配 Steam 版 **In Falsus 1.5.0b**（Build 27494335，Windows x64）。
+
+- 基于 1.5.0b 原版 DLL 重新制作补丁，修复更新后沿用旧版 DLL 导致的启动闪退。
+- 保留全曲显示、游玩曲绘和难度显示、结算难度显示修复。保留 DLC 归属检查和探潜进度、奖励判定。
+- v3 包含完整的 `GameAssembly.dll`，无需先安装 v2。旧版 DLL 与新版游戏文件不可混用。
+
+已实机验证启动和已购 DLC 加载。模拟测试覆盖选曲列表、缺失谱面、未购买 DLC 的限制和 980 组原有条件判断。尚未实机跑完整首歌曲，也未使用未购买 DLC 的账号实测。
+
 ## [v2](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) · 2026-12-18
 
 适配 In Falsus 1.5.0，Windows x64。此版本已包含 v1 的全部改动，无需先安装 v1。

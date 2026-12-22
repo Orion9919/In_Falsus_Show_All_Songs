@@ -2,15 +2,17 @@
 
 # In Falsus 全曲显示补丁
 
-适用于 Steam 版 **In Falsus 1.5.0 · Windows x64**。无需先通关剧情，即可在选曲页查看受剧情进度限制的歌曲，选择已有谱面的难度。v2 同时修正了游玩时的占位曲绘和难度问号，以及结算页的难度数字。
+适用于 Steam 版 **In Falsus 1.5.0b · Windows x64 · Steam Build 27494335**。无需先通关剧情，即可在选曲页查看受剧情进度限制的歌曲，选择已有谱面的难度。v3 同时修正了游玩时的占位曲绘和难度问号，以及结算页的难度数字。
 
-[直接下载 GameAssembly.dll](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/download/v2/GameAssembly.dll) · [v2 发布说明](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) · [查看更新日志](CHANGELOG.md)
+[直接下载 GameAssembly.dll](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/download/v3/GameAssembly.dll) · [v3 发布说明](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v3) · [查看更新日志](CHANGELOG.md)
+
+> **升级后启动闪退？** 1.5.0b 与旧补丁不兼容。请先在 Steam 中验证游戏文件完整性，恢复当前版本的原版 DLL，再核对下方哈希并安装 v3。仍在使用 1.5.0 的玩家请下载 [v2](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2)。
 
 ## 安装与升级
 
 1. 完全退出游戏。在 Steam 库中右键 **In Falsus**，选择 **管理 → 浏览本地文件**。打开后应能看到 `infalsus.exe` 和 `GameAssembly.dll`。
-2. 把原版 `GameAssembly.dll` 备份到游戏目录之外。从 v1 升级时，请保留之前的原版备份。
-3. 从 [v2 Release](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v2) 的 **Assets** 下载 `GameAssembly.dll`。可选的 `GameAssembly.dll.sha256` 用于校验文件。
+2. 把原版 `GameAssembly.dll` 备份到游戏目录之外。请使用 1.5.0b 的原版文件，避免将旧补丁当作备份。
+3. 从 [v3 Release](https://github.com/Orion9919/In_Falsus_Show_All_Songs/releases/tag/v3) 的 **Assets** 下载 `GameAssembly.dll`。可选的 `GameAssembly.dll.sha256` 用于校验文件。
 4. 将下载的 `GameAssembly.dll` 复制到 `infalsus.exe` 所在目录，选择**替换目标中的文件**。无需改名。
 5. 从 Steam 启动游戏，进入选曲页。可以选一首之前因剧情进度而锁定的歌曲，检查游玩和结算时的曲绘与难度数字。
 
@@ -23,12 +25,12 @@
 
 ## 版本与校验
 
-本补丁针对 1.5.0 的特定构建制作。游戏更新后请先恢复对应版本的原版文件。如果原版哈希与下表不同，请勿套用这个 DLL。
+v3 仅适用于 1.5.0b（Build 27494335）。游戏更新后请先恢复对应版本的原版文件。如果原版哈希与下表不同，请勿套用这个 DLL。
 
 | 文件 | SHA-256 |
 | --- | --- |
-| 1.5.0 原版 `GameAssembly.dll` | `36db4bed0b69d17ca230683d76899a363a70e7675abf4b1c5a61e555d2d38dfc` |
-| v2 补丁 `GameAssembly.dll` | `1432031f07e1bca2ce87ae69114d59a56ce6a22e3d07943bc044071b4ca947de` |
+| 1.5.0b 原版 `GameAssembly.dll` | `972e0bb6a121b1719f759bbc19741efe84026e81eeb108efc13c09b67e347b7a` |
+| v3 补丁 `GameAssembly.dll` | `2e4534aa7a965bc69e1eb9f9636e219e032c8ddfb80d37c13c5e391b0867c6b1` |
 
 原版和补丁文件同名。替换前，分别在游戏目录和下载目录中打开 PowerShell，运行以下命令，对照上表检查各自的哈希值。
 
